@@ -8,14 +8,14 @@ License: MIT
 ## Project Structure:
 Framework has following Folders/Files
 
-app (For managing your code here)
-core (Need not to change anything, it is code provided by FAST-PHP)
-logs (All Log files are generated in this folder)
-.htaccess (For Server Configuration)
-index.php (Main file)
-vendor (for external libraries)
-composer.json
-composer.lock
+* app (For managing your code here)
+* core (Need not to change anything, it is code provided by FAST-PHP)
+* logs (All Log files are generated in this folder)
+* .htaccess (For Server Configuration)
+* index.php (Main file)
+* vendor (for external libraries)
+* composer.json
+* composer.lock
 
 
 It is recommended that you keep all your code in app/ directory so that it can be managed easily with less efforts.
