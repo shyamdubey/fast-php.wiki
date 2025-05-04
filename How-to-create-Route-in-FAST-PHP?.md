@@ -5,9 +5,9 @@ Fast-Php provides a class `Router` which contains static methods get(), post(), 
 
 Go to index.php and create routes
 
-`Route::get("/url", HomeService::class."@hanleUrl", $middlewares = [])`
+`Route::get("/url", HomeService::class."@handleUrl", $middlewares = [])`
 
-By default all the urls are prefixed by `api/` So in the browser, you will pass `http://localhost/api/url`
+You will pass `http://localhost/url` and the application will serve the method handleUrl of HomeService class.
 
 ## Points for creating routes:
 * You need to provide fully qualified path of Callback Class and concat this with @ with the required function as second parameter.
