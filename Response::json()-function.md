@@ -1,3 +1,5 @@
+# Response::json(HttpStatus, $data);
+
 This function is used to return the Response back to the user in form of json. 
 
 It takes two parameters 
