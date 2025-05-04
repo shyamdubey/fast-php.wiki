@@ -15,4 +15,22 @@ You will pass `http://localhost/url` and the application will serve the method h
 * Router class supports GET, POST, PUT, DELETE, MERGE requests. All routes are created separately with provided methods.
 
 
+## Get Route Variables in Class Function
+
+Suppose you have created a route 
+Route::get("/user/{username}", User service::class."@get_user_by_username");
+
+Now you will be thinking how you can get the value of {username}? You simple place a $params variable in function like that. 
+
+
+function get_user_by_username($params)
+{
+
+  $username = $params['username'];
+
+}
+
+
+To get the request body. Either you can call Request::get_body() or $params['request_body']
+
 
